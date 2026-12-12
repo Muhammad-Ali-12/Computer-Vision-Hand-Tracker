@@ -1,4 +1,4 @@
-# GestureOS
+# GestureOS 🎖️
 
 > **If computers can see what we're doing, do we always need to touch them to interact with them?**
 
